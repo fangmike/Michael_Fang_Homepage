@@ -1,5 +1,6 @@
 ---
 title: Welcome to my blog
 ---
-
-testing to put things here
+test 1 
+test 2
+test 3
